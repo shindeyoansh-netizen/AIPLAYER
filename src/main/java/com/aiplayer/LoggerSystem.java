@@ -1,0 +1,2 @@
+package com.aiplayer;import java.nio.file.*;import java.time.Instant;
+public class LoggerSystem { private final Path file=Path.of("run/config/AIPlayer/logs.txt"); private boolean debug; public LoggerSystem(boolean debug){this.debug=debug;} public void log(String m){String l="[AIPlayer] "+Instant.now()+" "+m+"\n"; try{Files.createDirectories(file.getParent()); Files.writeString(file,l,StandardOpenOption.CREATE,StandardOpenOption.APPEND);}catch(Exception ignored){} if(debug) System.out.print(l);} }
