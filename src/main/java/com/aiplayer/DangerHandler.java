@@ -1,0 +1,1 @@
+package com.aiplayer; public class DangerHandler { private final LoggerSystem l; private final BaritoneController b; public DangerHandler(LoggerSystem l, BaritoneController b){this.l=l;this.b=b;} public boolean detectAndHandleDanger(){ return false; }}
